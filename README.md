@@ -12,8 +12,6 @@ La aplicación transforma el análisis exploratorio del notebook en una experien
 diabetes_dash_project/
 │
 ├── data/
-│   ├── metadata/
-│   │   └── data_dictionary.csv
 │   └── processed/
 │       └── diabetes_clean.csv        ← CSV procesado usado por la app
 │
