@@ -50,7 +50,6 @@ diabetes_dash_project/
 │
 ├── requirements.txt
 ├── README.md
-└── .gitignore
 ```
 
 ---
